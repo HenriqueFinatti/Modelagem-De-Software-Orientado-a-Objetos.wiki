@@ -1,5 +1,5 @@
 
-![Casos De Uso](imagens/Casos De Uso.drawio.png)
+![Casos De Uso](https://github.com/HenriqueFinatti/Modelagem-De-Software-Orientado-a-Objetos/blob/main/imagens/Casos%20de%20Uso.drawio.png)
 |Identificador|UC-01 - Carregar UEv|
 |-------------|-----|
 |Função|Permite ao administrador carregar as informações da UEg na UEv|
