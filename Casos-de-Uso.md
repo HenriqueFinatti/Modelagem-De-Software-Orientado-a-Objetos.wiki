@@ -1,4 +1,5 @@
 
+![Casos De Uso](imagens/Casos De Uso.drawio.png)
 |Identificador|UC-01 - Carregar UEv|
 |-------------|-----|
 |Função|Permite ao administrador carregar as informações da UEg na UEv|
