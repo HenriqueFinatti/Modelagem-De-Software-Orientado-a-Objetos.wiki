@@ -42,8 +42,8 @@ class Voto{
   -double qtdeNulos
 }
 
-Administrador "1" o-- "0..*" UEg : Administra
-Candidato "1" *-- "0..*" Voto : Recebe
+Administrador --> UEg : Administra
+Candidato <-- Voto : Recebe
 UEg "1" o-- "1..100" UEv : Gerencia
 UEv "1" *-- "0..*" Voto : Contabiliza
 UEv "1" o-- "1..*" Eleitor : Vota
