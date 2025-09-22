@@ -12,41 +12,53 @@ Pessoa: -String cpf
 Pessoa: -String email
 Pessoa: -String regiao
 
-Eleitor: -String localDeVoto
+
+class Eleitor{
+  -String localDeVoto
+  +verificarAptidaoEleitor()
+}
 
 class Candidato{
   -String cargo
 }
 
 class UEg{
-  -int id
-  +conectarComUEv()
+    - Eleitor lista_eleitores;
+    - Candidatos lista_candidatos;
+    + totalizaVotosUEv()
+    +carregarUEvs()
+    +cadastrarUEv()
+    +consultaEleitor()
+    +consultaCandidato()
 }
 
 class UEv{
   -int id
   +votar()
+  +contabilizarVotos()
 }
 
-class Administrador{
-  -String nome
-  -int id
- +obterDadosDoSite()
- +contabilizarVotos()
-
+class GerenciadorDoSistema{
+    - Eleitor lista_eleitores;
+    - Candidatos lista_candidatos;
+    + obterDadosDoSite()
+    + totalizaVotosUEg()
+    + cadastrarDadosNaUEg()
+    + divulgarResultado()
 }
 
 class Voto{
   -double qtde
   -double qtdeBrancos
   -double qtdeNulos
+  +registrarVoto()
 }
 
-Administrador --> UEg : Administra
-Candidato <-- Voto : Recebe
-UEg "1" o-- "1..100" UEv : Gerencia
-UEv "1" *-- "0..*" Voto : Contabiliza
-UEv "1" o-- "1..*" Eleitor : Vota
+GerenciadorDoSistema "1" <-- "0..*" UEg
+Candidato "1" <-- "0..*" Voto : Recebe
+UEg "1" o-- "1..100" UEv
+UEv "1" *-- "0..*" Voto
+UEv "1" o-- "1..*" Eleitor
 
 
 
