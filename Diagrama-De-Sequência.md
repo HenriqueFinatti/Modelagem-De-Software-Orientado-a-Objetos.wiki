@@ -13,11 +13,11 @@
 
 
 ## Diagrama de sequência do UC-04
-![UC-04](https://github.com/HenriqueFinatti/Modelagem-De-Software-Orientado-a-Objetos/blob/main/imagens/VerificarListaCandidatos.drawio.png)
+![UC-04](https://github.com/HenriqueFinatti/Modelagem-De-Software-Orientado-a-Objetos/blob/main/imagens/UC_04%20-%20VerificarListaCandidatos.drawio.png)
 
 
 ## Diagrama de sequência do UC-05
-![UC-05](https://github.com/HenriqueFinatti/Modelagem-De-Software-Orientado-a-Objetos/blob/main/imagens/VerificarListaEleitores.drawio.png)
+![UC-05](https://github.com/HenriqueFinatti/Modelagem-De-Software-Orientado-a-Objetos/blob/main/imagens/UC_05%20-%20VerificarListaEleitores.drawio.png)
 
 
 ## Diagrama de sequência do UC-06
@@ -29,4 +29,4 @@
 
 
 ## Diagrama de sequência do UC-08
-![UC-08](https://github.com/HenriqueFinatti/Modelagem-De-Software-Orientado-a-Objetos/blob/main/imagens/votar.drawio.png)
+![UC-08](https://github.com/HenriqueFinatti/Modelagem-De-Software-Orientado-a-Objetos/blob/main/imagens/UC_08%20-%20votar.drawio.png)
