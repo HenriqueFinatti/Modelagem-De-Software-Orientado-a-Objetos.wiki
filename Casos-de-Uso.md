@@ -47,7 +47,7 @@
 |Atores|Administrador|
 |Pré Condição|Os votos devem ser contabilizados|
 |Pós Condição|O resultado será divulgado|
-|Fluxo Principal|1. O administrador  envia o resultado da eleição para o site do cadastro.|
+|Fluxo Principal|1. O administrador  envia o resultado da eleicao para o site do cadastro.|
 
 |Identificador|UC-07 - Carregar UEg|
 |-------------|-----|
@@ -64,5 +64,7 @@
 |Pré Condição|1. O eleitor deve estar cadastrado no site de cadastro <br> O eleitor não deve ter votado anteriormente|
 |Pós Condição|O voto será contabilizado pela UEv|
 |Fluxo Principal|1. O eleitor se identifica a partir do documento pessoal<br> 2. A UEv se comunica com o site de cadastro para validar as informações do eleitor<br> 3. O eleitor seleciona o candidato<br>4. Eleitor confirma o voto<br>5. A UEv contabiliza o voto<br> 6. A UEv se comunica com o site de cadastro para informar que aquele eleitor já votou|
+|Fluxo Alternativo 1|3. O eleitor seleciona o voto em branco<br>4. Eleitor confirma o voto<br>5. A UEv contabiliza o voto<br> 6. A UEv se comunica com o site de cadastro para informar que aquele eleitor já votou|
+|Fluxo Alternativo 2|3. O eleitor seleciona o voto em nulo<br>4. Eleitor confirma o voto<br>5. A UEv contabiliza o voto<br> 6. A UEv se comunica com o site de cadastro para informar que aquele eleitor já votou|
 |Fluxo Alternativo 1|3. O eleitor seleciona o voto em branco<br>4. Eleitor confirma o voto<br>5. A UEv contabiliza o voto<br> 6. A UEv se comunica com o site de cadastro para informar que aquele eleitor já votou|
 |Fluxo Alternativo 2|3. O eleitor seleciona o voto em nulo<br>4. Eleitor confirma o voto<br>5. A UEv contabiliza o voto<br> 6. A UEv se comunica com o site de cadastro para informar que aquele eleitor já votou|
