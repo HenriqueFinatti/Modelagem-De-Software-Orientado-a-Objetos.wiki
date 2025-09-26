@@ -1,5 +1,3 @@
-# Diagrama De Classes
-
 ```mermaid
 classDiagram
 Pessoa <|-- Eleitor
