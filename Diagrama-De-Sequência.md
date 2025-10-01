@@ -21,7 +21,7 @@
 
 
 ## Diagrama de sequência do UC-06
-![UC-06](https://github.com/HenriqueFinatti/Modelagem-De-Software-Orientado-a-Objetos/blob/main/imagens/UC_06%20-%20Divulgar_Resultados.jpg)
+![UC-06](https://github.com/HenriqueFinatti/Modelagem-De-Software-Orientado-a-Objetos/blob/main/imagens/UC_06%20-%20Divulgar_Resultados.png)
 
 
 ## Diagrama de sequência do UC-07
