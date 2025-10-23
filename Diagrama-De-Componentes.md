@@ -1,0 +1,1 @@
+![](https://github.com/HenriqueFinatti/Modelagem-De-Software-Orientado-a-Objetos/blob/main/Lab6%20-%20Diagrama_De_Componentes/diagrama_componentes.drawio.png)
